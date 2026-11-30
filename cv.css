@@ -172,10 +172,12 @@ html,body{overflow-x:clip}
 .reveal .kick{position:relative;font:500 clamp(11px,1.1vw,14px) var(--mono);letter-spacing:.42em;text-transform:uppercase;color:var(--cyan)}
 .reveal .word{position:relative;font:400 clamp(96px,19vw,300px)/.9 var(--serif);letter-spacing:-.02em;color:#fff;margin:.12em 0 .1em;white-space:nowrap}
 .reveal .word span{display:inline-block;will-change:transform,opacity,filter}
+.reveal .skip{all:unset;cursor:pointer;position:absolute;left:50%;bottom:clamp(20px,5vh,48px);translate:-50% 0;padding:10px 18px;border-radius:999px;border:1px solid rgba(94,231,255,.35);background:rgba(6,7,11,.55);backdrop-filter:blur(6px);font:500 12px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--cyan);transition:background .2s,border-color .2s}
+.reveal .skip:hover,.reveal .skip:focus-visible{background:rgba(94,231,255,.12);border-color:var(--cyan)}
 .reveal .tagline{position:relative;font:400 clamp(22px,2.6vw,38px)/1.2 var(--serif);font-style:italic;color:var(--amber)}
 @media (prefers-reduced-motion: reduce){
   .reveal{height:auto;margin-top:0}.reveal .stage{position:relative;height:auto;padding:12vh 0}
-  .reveal .burst{display:none}
+  .reveal .burst,.reveal .skip{display:none}
 }
 
 @media print{

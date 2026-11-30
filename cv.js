@@ -75,6 +75,7 @@
     const letters = [...word.children];
     const q = sel => reveal.querySelector(sel);
     const kick = q('.kick'), tag = q('.tagline'), orb = q('.orb'), burst = q('.burst'), stage = q('.stage');
+    const skip = q('.skip'); // jumps past the block, to the section's own content
     const r1 = q('.r1'), r2 = q('.r2'), r3 = q('.r3');
     const cl = x => Math.min(1, Math.max(0, x)), seg = (p, a, b) => cl((p - a) / (b - a));
     const out = t => 1 - Math.pow(1 - t, 3), inout = t => t * t * (3 - 2 * t);
@@ -104,7 +105,9 @@
       const lift = inout(seg(p, .82, 1));
       stage.style.opacity = 1 - lift;
       stage.style.transform = `scale(${1 + .12 * lift})`;
+      skip.style.visibility = lift > .5 ? 'hidden' : '';
     };
+    skip.addEventListener('click', () => scrollTo({ top: scrollY + reveal.getBoundingClientRect().bottom - innerHeight * .1, behavior: 'smooth' }));
     const ask = () => { if (!queued) { queued = true; requestAnimationFrame(draw); } };
     addEventListener('scroll', ask, { passive: true });
     addEventListener('resize', ask);
