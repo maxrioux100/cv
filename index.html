@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Max Rioux — Outillage &amp; backend · Tooling &amp; backend</title>
+<meta name="description" content="Développeur outillage et backend : l'infrastructure qui rend les agents IA productifs et fiables. Tooling and backend developer: the infrastructure that makes AI agents productive and trustworthy.">
+<meta property="og:title" content="Max Rioux — Tooling & backend">
+<meta property="og:image" content="media/poster-fr.jpg">
+<link rel="stylesheet" href="fonts/fonts.css">
+<link rel="stylesheet" href="cv.css">
+</head>
+<body>
+<div class="grain" aria-hidden="true"></div>
+
+<nav class="top">
+  <a class="me" href="#top">Max Rioux</a>
+  <a href="#projects"><span data-fr>Projets</span><span data-en>Projects</span></a>
+  <a href="#gideon">Gideon</a>
+  <a href="#cybercrew">CyberCrew</a>
+  <a href="#science">Science</a>
+  <a href="#path"><span data-fr>Parcours</span><span data-en>Path</span></a>
+  <a href="#about"><span data-fr>Moi</span><span data-en>About</span></a>
+  <span class="sp"></span>
+  <div class="lang" role="group" aria-label="Langue / Language">
+    <button type="button" data-l="fr" aria-pressed="false">FR</button><button type="button" data-l="en" aria-pressed="true">EN</button>
+  </div>
+</nav>
+
+<main id="top">
+<!-- ============================== HERO ============================== -->
+<section class="hero">
+  <div class="eyebrow"><span data-fr>Développeur · outillage &amp; backend · Québec</span><span data-en>Developer · tooling &amp; backend · Québec</span></div>
+  <h1><span data-fr>Je construis l’infrastructure qui rend les agents IA <em>productifs — et fiables.</em></span><span data-en>I build the infrastructure that makes AI agents <em>productive — and trustworthy.</em></span></h1>
+  <p class="lede"><span data-fr>Physique, informatique, trois domaines de recherche, une économie d’objets de jeu en production, et depuis octobre : <b>Gideon</b>, l’assistant qui orchestre mes agents à la voix, sous des règles qu’ils ne peuvent pas contourner.</span><span data-en>Physics, computer science, three research fields, an in-game item economy in production, and since October: <b>Gideon</b>, the voice-driven assistant that orchestrates my agents under rules they can’t bypass.</span></p>
+  <div class="ctas">
+    <button type="button" class="btn primary" id="play-film" aria-expanded="false" aria-controls="film"><span class="when-closed">▶ <span data-fr>Voir le film</span><span data-en>Watch the film</span> <span class="k">2:51</span></span><span class="when-open">✕ <span data-fr>Masquer le film</span><span data-en>Hide the film</span></span></button>
+    <a class="btn" id="pdf" target="_blank" rel="noopener" href="Max-Rioux-CV-fr.pdf" data-href-fr="Max-Rioux-CV-fr.pdf" data-href-en="Max-Rioux-CV-en.pdf">⤓ <span data-fr>CV en PDF</span><span data-en>PDF résumé</span></a>
+    <a class="btn" href="#contact">✉ <span data-fr>Me joindre</span><span data-en>Get in touch</span></a>
+  </div>
+  <div id="film" hidden>
+    <div class="player">
+      <video id="filmvid" controls playsinline preload="none" poster="media/poster-fr.jpg"
+        data-src-fr="media/film-fr.mp4" data-src-en="media/film-en.mp4" data-poster-fr="media/poster-fr.jpg" data-poster-en="media/poster-en.jpg"></video>
+    </div>
+  </div>
+  <div class="stats">
+    <div><b data-count="14">14</b><span data-fr>projets</span><span data-en>projects</span></div>
+    <div><b data-count="731">731</b><span>commits</span></div>
+    <div><b data-count="412">412</b><span>pull requests</span></div>
+    <div><b data-count="397">397</b><span>issues</span></div>
+  </div>
+  <p class="stats-note"><span data-fr>Octobre – novembre 2026, comptés depuis les dépôts git et GitHub.</span><span data-en>October – November 2026, counted from the git repositories and GitHub.</span></p>
+</section>
+
+
+<!-- ============================== PROJECTS ============================== -->
+<section id="projects">
+  <div class="eyebrow violet">01 · <span data-fr>Projets IA, oct. – nov. 2026</span><span data-en>AI projects, Oct – Nov 2026</span></div>
+  <h2><span data-fr>Quatorze projets depuis octobre, <em>tous livrés avec des agents.</em></span><span data-en>Fourteen projects since October, <em>all shipped with agents.</em></span></h2>
+  <div class="grid">
+    <article class="card"><img src="media/brainevolver.jpg" alt="" loading="lazy" data-video="media/tiles/brainevolver.mp4"><div class="b"><div class="tag">FastAPI · MongoDB · React</div><h3>BrainEvolver</h3><p data-fr>Tuteur et jeux réunis : il trouve ce qui te manque dans un arbre de prérequis, l’enseigne en mini-jeux, et fait revenir chaque notion au bon moment pour qu’elle reste.</p><p data-en>Tutor and games in one: it finds what you’re missing on a prerequisite tree, teaches it through mini-games, and brings each idea back at the right time so it sticks.</p></div></article>
+    <article class="card"><img src="media/gameplayer.jpg" alt="" loading="lazy" data-video="media/tiles/gameplayer.mp4"><div class="b"><div class="tag">Lua · Python</div><h3>GamePlayer</h3><p data-fr>Claude joue à The Binding of Isaac : un mod Lua gère les réflexes à chaque image, Claude prend les décisions ; tests A/B sur graines fixes.</p><p data-en>Claude plays The Binding of Isaac: a Lua mod handles reflexes every frame, Claude makes the decisions; A/B tests on fixed seeds.</p></div></article>
+    <article class="card"><img src="media/ghostwire.jpg" alt="" loading="lazy" data-video="media/tiles/ghostwire.mp4"><div class="b"><div class="tag">Godot · GDScript · 476 tests</div><h3>Ghostwire</h3><p data-fr>Infiltration cyber à la première personne : des gardes qui perçoivent la lumière, le bruit et la vue ; piratage d’appareil en appareil.</p><p data-en>First-person cyber infiltration: guards that perceive light, noise and sight; hacking from device to device.</p></div></article>
+    <article class="card"><img src="media/seedfold.jpg" alt="" loading="lazy" data-video="media/tiles/seedfold.mp4"><div class="b"><div class="tag">Phaser 4 · React 19 · Fastify · MongoDB</div><h3>Seedfold</h3><p data-fr>Jeu 2D en ligne avec serveur autoritaire : chaque action validée côté serveur, mondes procéduraux.</p><p data-en>Online 2D game with an authoritative server: every action validated server-side, procedural worlds.</p></div></article>
+    <article class="card"><img src="media/genetic.jpg" alt="" loading="lazy" data-video="media/tiles/genetic.mp4"><div class="b"><div class="tag"><span data-fr>Conception de jeu</span><span data-en>Game design</span></div><h3>Genetic</h3><p data-fr>Un jeu où la colonie, c’est la vie elle-même : génomes en vrais codons, cinq échelles simulées ensemble.</p><p data-en>A game where the colony is life itself: genomes in real codons, five scales simulated together.</p></div></article>
+    <article class="card"><img src="media/dartcam.jpg" alt="" loading="lazy" data-video="media/tiles/dartcam.mp4"><div class="b"><div class="tag">Python · YOLO11 · 60 tests</div><h3>DartCam</h3><p data-fr>Fléchettes en ligne entre amis, une webcam qui compte les points. 99 % sur des photos comme celles de l’entraînement, la moitié sur de vraies webcams : j’ai donc bâti un outil pour annoter de vraies vidéos et réentraîner.</p><p data-en>Online darts with friends, scored by a webcam. 99% on photos like its training set, about half on real webcams, so I built a tool to tag real videos and retrain.</p></div></article>
+    <article class="card"><img src="media/heirloom.jpg" alt="" loading="lazy" data-video="media/tiles/heirloom.mp4"><div class="b"><div class="tag">TypeScript · vitest</div><h3>Heirloom</h3><p data-fr>Roguelike de dynastie : traits et rancunes passent à l’héritier ; équilibré par 2 000 parties de bot.</p><p data-en>Dynasty roguelike: traits and grudges pass to the heir; balanced by 2,000 bot runs.</p></div></article>
+    <article class="card"><img src="media/animationlab.jpg" alt="" loading="lazy" data-video="media/tiles/animationlab.mp4"><div class="b"><div class="tag">three.js · GLSL · Web Audio</div><h3>AnimationLab</h3><p data-fr>The Rat King, un court métrage écrit entièrement en code.</p><p data-en>The Rat King, a short film written entirely in code.</p></div></article>
+    <article class="card"><img src="media/airflow.jpg" alt="" loading="lazy" data-video="media/tiles/airflow.mp4"><div class="b"><div class="tag">WebGPU · WGSL · Svelte 5</div><h3>AirFlow</h3><p data-fr>Lattice-Boltzmann 3D sur le GPU, dans le navigateur : quelles fenêtres ouvrir, et l’air qu’on voit bouger.</p><p data-en>3D lattice-Boltzmann on the GPU, in the browser: which windows to open, and the air you see moving.</p></div></article>
+    <article class="card"><img src="media/lifeorganizer.jpg" alt="" loading="lazy" data-video="media/tiles/lifeorganizer.mp4"><div class="b"><div class="tag">Python · MongoDB · ~550 tests</div><h3>LifeOrganizer</h3><p data-fr>La vie de tous les jours sur mon serveur : transactions, sauvegardes quotidiennes, mise à jour qui teste avant de s’installer.</p><p data-en>Everyday life on my home server: transactions, daily backups, an auto-update that tests before installing.</p></div></article>
+    <article class="card"><img src="media/homeserver.jpg" alt="" loading="lazy" data-video="media/tiles/homeserver.mp4"><div class="b"><div class="tag">FastAPI · WireGuard · restic · 310 tests</div><h3>Home Server</h3><p data-fr>Mon serveur, monté de zéro : VPN, sauvegardes, mise à jour au merge, et un panneau web pour les services, les appareils VPN et les clés SSH.</p><p data-en>My server, built from scratch: VPN, backups, updates on merge, and a web panel for services, VPN devices and SSH keys.</p></div></article>
+    <article class="card"><img src="media/rendement_metro.jpg" alt="" loading="lazy" data-video="media/tiles/rendement_metro.mp4"><div class="b"><div class="tag">Kotlin · Compose · Room</div><h3>Rendement Metro</h3><p data-fr>App Android hors ligne pour suivre mon rendement au travail ; logique pure testée, conçue et livrée en un jour.</p><p data-en>Offline Android app to track my productivity at work; pure, tested logic, designed and shipped in a day.</p></div></article>
+    <article class="card"><img src="media/webcomponents.jpg" alt="" loading="lazy" data-video="media/tiles/webcomponents.mp4"><div class="b"><div class="tag">JS · CSS · Python</div><h3>WebComponents</h3><p data-fr>La banque de composants de tous mes projets : 67 bibliothèques évaluées, 41 retenues, aperçus en direct.</p><p data-en>The component bank for all my projects: 67 libraries evaluated, 41 kept, live previews.</p></div></article>
+    <article class="card film-card"><button type="button" class="filmthumb" id="play-film-2"><img src="media/poster-fr.jpg" data-src-fr="media/poster-fr.jpg" data-src-en="media/poster-en.jpg" alt=""><span>▶</span></button><div class="b"><div class="tag"><span data-fr>Fait en code</span><span data-en>Made in code</span></div><h3><span data-fr>Ce film</span><span data-en>This film</span></h3><p data-fr>Une page web rendue image par image (Playwright, ffmpeg), coupée sur les temps de la musique.</p><p data-en>A web page rendered frame by frame (Playwright, ffmpeg), cut on the music’s beats.</p></div></article>
+  </div>
+</section>
+
+<!-- ============================== GIDEON ============================== -->
+<section id="gideon">
+  <div class="reveal" aria-hidden="true">
+    <div class="stage">
+      <div class="burst"></div>
+      <svg class="orb" viewBox="0 0 520 520"><defs><radialGradient id="rvg"><stop offset="0" stop-color="#5ee7ff" stop-opacity=".55"/><stop offset=".55" stop-color="#2a6cff" stop-opacity=".12"/><stop offset="1" stop-color="#000" stop-opacity="0"/></radialGradient></defs><circle cx="260" cy="260" r="250" fill="url(#rvg)"/><circle class="r1" cx="260" cy="260" r="120" fill="none" stroke="#9ff3ff" stroke-width="2"/><circle class="r2" cx="260" cy="260" r="160" fill="none" stroke="#5ee7ff" stroke-width="1.2" stroke-dasharray="3 9"/><circle class="r3" cx="260" cy="260" r="205" fill="none" stroke="#5ee7ff" stroke-width="1"/></svg>
+      <div class="kick"><span data-fr>Le quatorzième projet</span><span data-en>The fourteenth project</span></div>
+      <div class="word">Gideon</div>
+      <div class="tagline"><span data-fr>Celui qui fait tourner les treize autres.</span><span data-en>The one that runs the other thirteen.</span></div>
+    </div>
+  </div>
+  <div class="feature">
+    <div>
+      <div class="eyebrow cyan">02 · Gideon</div>
+      <h2><span data-fr>Un studio d’agents, <em>sous contrôle.</em></span><span data-en>A studio of agents, <em>under control.</em></span></h2>
+      <p class="lede small"><span data-fr>Mon assistant autour de Claude Code : je lui parle, il orchestre des agents IA qui codent, testent, se relisent et ouvrent des PR, sous des règles appliquées par du code.</span><span data-en>My assistant around Claude Code: I talk to it, it orchestrates AI agents that code, test, review each other and open PRs, under rules enforced by code.</span></p>
+      <ul class="points">
+        <li><b data-fr>La voix, entièrement locale.</b><b data-en>Voice, fully local.</b> <span data-fr>Mot d’éveil entraîné sur ma voix, Whisper sur GPU, relecture à voix haute avant envoi. Aucun son ne quitte la machine ; les secrets sont masqués par OCR sur chaque capture.</span><span data-en>A wake word trained on my voice, Whisper on GPU, read back aloud before sending. No audio leaves the machine; secrets are blacked out by OCR on every screenshot.</span></li>
+        <li><b data-fr>Un orchestre d’agents.</b><b data-en>An orchestra of agents.</b> <span data-fr>Chaque sous-agent dans son onglet, sur le modèle le moins cher qui fera bien le travail (Haiku · Sonnet · Opus).</span><span data-en>Each sub-agent in its own tab, on the cheapest model that will do the job well (Haiku · Sonnet · Opus).</span></li>
+        <li><b data-fr>Une IA écrit, une autre relit.</b><b data-en>One AI writes, another reviews.</b> <span data-fr>Codex (GPT) relit chaque branche ; Claude vérifie chaque constat contre le code, corrige les vrais, refuse les faux avec la raison, jusqu’à ce qu’une passe ne trouve plus rien.</span><span data-en>Codex (GPT) reviews each branch; Claude checks every finding against the code, fixes the real ones, declines the false ones with a reason, until a pass finds nothing.</span></li>
+        <li><b data-fr>Des garde-fous, pas des consignes.</b><b data-en>Guardrails, not guidelines.</b> <span data-fr>Des hooks refusent ce qui casse les règles (commit sur main, merge, suite de tests complète sans raison) ; un registre dit quelle règle est appliquée par quoi.</span><span data-en>Hooks refuse what breaks the rules (commits on main, merges, a full test run without reason); a registry says which rule is enforced by what.</span></li>
+        <li><b data-fr>Mesuré.</b><b data-en>Measured.</b> <span data-fr>Chaque session archivée dans MongoDB, le coût de chaque PR en Claude et en GPT, un banc de replays qui évalue les prompts comme du code.</span><span data-en>Every session archived in MongoDB, each PR’s cost in Claude and GPT, a replay bench that evaluates prompts like code.</span></li>
+        <li><b data-fr>La maison, de partout.</b><b data-en>The house, from anywhere.</b> <span data-fr>Cinq ordinateurs reliés : un nouvel ordi rejoint par clé USB, la page par tunnel SSH, le bureau réveillé à distance par VPN.</span><span data-en>Five computers linked: a new one joins from a USB key, the page over an SSH tunnel, the desktop woken remotely over VPN.</span></li>
+      </ul>
+      <div class="pills"><span class="pill c">Python · aiohttp · MongoDB</span><span class="pill c">87 000 <span data-fr>lignes</span><span data-en>lines</span></span><span class="pill c">2 734 tests</span><span class="pill a">226 PR</span></div>
+    </div>
+    <div class="stack">
+      <figure class="shot tilt-l"><img src="media/gideon-rules.jpg" alt="" loading="lazy"><figcaption><span data-fr>Les règles, et le hook qui applique chacune</span><span data-en>The rules, and the hook that enforces each</span></figcaption></figure>
+      <figure class="shot tilt-l"><img src="media/gideon-history.jpg" alt="" loading="lazy"><figcaption><span data-fr>Chaque PR, son coût, son temps</span><span data-en>Every PR, its cost, its time</span></figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== CYBERCREW ============================== -->
+<section id="cybercrew">
+  <div class="eyebrow rose">03 · CyberCrew · BettyExplorer</div>
+  <div class="feature rev">
+    <div>
+      <h2><span data-fr>Des objets de jeu <em>qu’on possède vraiment.</em></span><span data-en>Game items <em>players truly own.</em></span></h2>
+      <p class="lede small"><span data-fr>Développeur, puis <b>associé à 20 %</b> de CyberCrew : des outils pour NFT et <b>DEATHMATCH</b> (devenu <b>Quantum Frame</b>, en bêta jouable dans le navigateur), un jeu sur Unreal Engine où chaque NFT est un objet du jeu, <b>échangeable</b> (en production pendant plusieurs années). Avant : <b>BettyExplorer</b>, mon propre produit, adopté par <b>46 créateurs</b>, chacun avec <b>son propre site web autonome, fait sur mesure</b>.</span><span data-en>Developer, then <b>20% co-owner</b> of CyberCrew: NFT tooling and <b>DEATHMATCH</b> (since renamed <b>Quantum Frame</b>, a beta playable in the browser), an Unreal Engine game where every NFT is an in-game item, <b>tradable</b> (in production for several years). Before that: <b>BettyExplorer</b>, my own product, adopted by <b>46 creators</b>, each with <b>their own custom, standalone website</b>.</span></p>
+      <ul class="points rose">
+        <li><span data-fr><b>Objets évolutifs</b> (prototypes) : des statistiques qui font monter l’objet de niveau, sur la blockchain ; on le possède, on gagne en l’améliorant, on le revend.</span><span data-en><b>Evolving assets</b> (prototypes): stats that level the item up, on the blockchain; you own it, earn while upgrading it, sell it later.</span></li>
+        <li><span data-fr>Migration Station : transférer ses actifs d’une chaîne à l’autre, vérifiés et suivis.</span><span data-en>Migration Station: moving assets from one chain to another, verified and tracked.</span></li>
+        <li><span data-fr>Personnalisation de personnage et accès selon le contenu du portefeuille.</span><span data-en>Character customisation and access gated by wallet contents.</span></li>
+        <li><span data-fr>BettyExplorer : pour chaque créateur, l’analyse de sa collection et du contenu réservé à ses détenteurs.</span><span data-en>BettyExplorer: for each creator, their collection’s analytics and holder-only content.</span></li>
+        <li><span data-fr>Une extension de navigateur pour le marché NFT de GameStop : historique de prix, aide aux offres (GameStop a fermé ce marché en 2024).</span><span data-en>A browser extension for GameStop’s NFT marketplace: price history, offers helper (GameStop closed that marketplace in 2024).</span></li>
+      </ul>
+    </div>
+    <div class="mosaic">
+      <figure class="mshot"><img src="media/cube.jpg" alt="DEATHMATCH" data-video="media/tiles/cube.mp4"><figcaption><span data-fr>Site de DEATHMATCH</span><span data-en>DEATHMATCH site</span></figcaption></figure>
+      <figure class="mshot"><img src="media/deathmatch.jpg" alt="Quantum Frame" data-video="media/tiles/deathmatch.mp4"><figcaption>Quantum Frame · Unreal Engine</figcaption></figure>
+      <figure class="mshot"><img src="media/migration.jpg" alt="Migration Station" data-video="media/tiles/migration.mp4"><figcaption>Migration Station</figcaption></figure>
+      <figure class="mshot"><img src="media/betty.jpg" alt="BettyExplorer" data-video="media/tiles/betty.mp4"><figcaption>BettyExplorer</figcaption></figure>
+      <figure class="mshot"><img src="media/nfthelper.jpg" alt="NFT helper" data-video="media/tiles/nfthelper.mp4"><figcaption><span data-fr>NFT helper · marché fermé</span><span data-en>NFT helper · market closed</span></figcaption></figure>
+    </div>
+  </div>
+  <div class="sub"><span data-fr>Le back-end et les données, <em>c’était moi.</em></span><span data-en>The back end and the data <em>were mine.</em></span></div>
+  <div class="be">
+    <div><b><span data-fr>Scrapers</span><span data-en>Scrapers</span></b><span data-fr>Plusieurs scrapers pour tout aller chercher : données de la blockchain, actifs NFT, données des utilisateurs.</span><span data-en>Several scrapers to fetch it all: blockchain data, NFT assets, user data.</span></div>
+    <div><b>CyberCrew</b><span data-fr>Le back-end des outils NFT et de Migration Station : des actifs transférés d’une chaîne à l’autre, vérifiés et suivis.</span><span data-en>The back end of the NFT tools and Migration Station: assets moved between chains, verified and tracked.</span></div>
+    <div><b>BettyExplorer</b><span data-fr>Le back-end d’analyse derrière les collections des 46 créateurs, nourri par ces scrapers.</span><span data-en>The analytics back end behind the 46 creators’ collections, fed by those scrapers.</span></div>
+  </div>
+</section>
+
+<!-- ============================== SCIENCE ============================== -->
+<section id="science">
+  <div class="eyebrow cyan">04 · Science</div>
+  <h2><span data-fr>Trois domaines, <em>une même méthode.</em></span><span data-en>Three fields, <em>one method.</em></span></h2>
+  <p class="lede small"><span data-fr>J’arrive dans un domaine que je ne connais pas, je l’apprends, et j’en construis les outils.</span><span data-en>I land in a field I don’t know, learn it, and build its tools.</span></p>
+  <div class="sci">
+    <div><svg class="viz" viewBox="0 0 240 70" aria-hidden="true"><path class="w1" d="M0 35 Q15 5 30 35 T60 35 T90 35 T120 35 T150 35 T180 35 T210 35 T240 35"/><path class="w2" d="M0 35 Q20 60 40 35 T80 35 T120 35 T160 35 T200 35 T240 35"/><text x="236" y="16" text-anchor="end">E = mc²</text></svg><div class="n"><span data-fr>FORMATION</span><span data-en>EDUCATION</span></div><h4><span data-fr>Physique &amp; informatique</span><span data-en>Physics &amp; computer science</span></h4><p data-fr>Université Laval, 2017 – 2022. La physique : des mathématiques très poussées, l’électricité et l’ordinateur compris jusqu’à leur cœur, et au-delà ; le domaine qui étudie l’œuvre d’Einstein. Plus les fondements de l’apprentissage machine, et une école d’hiver en IA, en parascolaire.</p><p data-en>Université Laval, 2017 – 2022. Physics: heavy mathematics, electricity and computers understood down to their core and beyond; the field that studies Einstein’s work. Plus machine-learning foundations, and an AI winter school as an extracurricular.</p></div>
+    <div><svg class="viz" viewBox="0 0 240 70" aria-hidden="true"><g class="edges"><path d="M30 40L80 18L130 44L180 20L215 48M80 18L95 58L130 44M180 20L160 58L130 44M30 40L95 58M215 48L160 58"/></g><g class="nodes"><circle cx="30" cy="40" r="4"/><circle cx="80" cy="18" r="5"/><circle cx="130" cy="44" r="7"/><circle cx="180" cy="20" r="4"/><circle cx="215" cy="48" r="4"/><circle cx="95" cy="58" r="3.5"/><circle cx="160" cy="58" r="3.5"/></g></svg><div class="n"><span data-fr>JOURNALISME</span><span data-en>JOURNALISM</span></div><h4>Pèse-savants</h4><p data-fr>Détecter les auteurs de fausses nouvelles par l’analyse de réseaux complexes.</p><p data-en>Detecting fake-news authors through complex-network analysis.</p></div>
+    <div><svg class="viz" viewBox="0 0 240 70" aria-hidden="true"><g class="bars"><rect x="14" y="40" width="22" height="26"/><rect x="50" y="28" width="22" height="38"/><rect x="86" y="34" width="22" height="32"/><rect x="122" y="18" width="22" height="48"/><rect x="158" y="24" width="22" height="42"/><rect x="194" y="8" width="22" height="58"/></g></svg><div class="n"><span data-fr>STATISTIQUES</span><span data-en>STATISTICS</span></div><h4>Sentinelle-Nord</h4><p data-fr>Mesurer l’impact de subventions de recherche ; statistiques et gestion de projet.</p><p data-en>Measuring the impact of research grants; statistics and project management.</p></div>
+    <div><svg class="viz" viewBox="0 0 240 70" aria-hidden="true"><path class="tr" d="M0 50 L30 50 L36 14 L44 46 L70 50 L100 50 L105 30 L112 48 L140 50 L150 50 L156 8 L164 44 L176 50 L205 50 L210 26 L218 47 L240 50"/></svg><div class="n"><span data-fr>NEURO-MÉDICAL</span><span data-en>NEURO-MEDICAL</span></div><h4>Cervo</h4><p data-fr>Imagerie calcique de cerveaux de souris sous stress : détection de neurones, séries temporelles.</p><p data-en>Calcium imaging of mouse brains under stress: neuron detection, time series.</p></div>
+  </div>
+  <div class="sub"><span data-fr>Le back-end et les données, <em>c’était moi.</em></span><span data-en>The back end and the data <em>were mine.</em></span></div>
+  <div class="be">
+    <div><b>Cervo</b><span data-fr>Le back-end des données d’imagerie : les enregistrements, la détection de neurones et les séries temporelles qui en sortent.</span><span data-en>The imaging data back end: the recordings, and the neuron detection and time series built on them.</span></div>
+    <div><b>Sentinelle-Nord</b><span data-fr>La base de données des subventions, et les statistiques qui en mesurent l’impact.</span><span data-en>The grants database, and the statistics measuring their impact.</span></div>
+    <div><b>Pèse-savants</b><span data-fr>La collecte des données et le graphe des auteurs et de leurs liens, prêt pour l’analyse.</span><span data-en>The data collection, and the graph of authors and their links, ready for analysis.</span></div>
+  </div>
+</section>
+
+<!-- ============================== PATH ============================== -->
+<section id="path">
+  <div class="eyebrow">05 · <span data-fr>Parcours</span><span data-en>Path</span></div>
+  <h2><span data-fr>Des chemins <em>qui se chevauchent.</em></span><span data-en>Paths <em>that overlap.</em></span></h2>
+  <div class="tl" role="img" aria-label="Chronologie / Timeline">
+    <div class="years"><span>2017</span><span>2018</span><span>2019</span><span>2020</span><span>2021</span><span>2022</span><span>2023</span><span>2024</span><span>2025</span><span>2026</span></div>
+    <div class="row"><div class="bar" style="--a:3;--b:21;--c:#5ee7ff">Université Laval <small data-fr>physique · informatique</small><small data-en>physics · CS</small></div></div>
+    <div class="row"><div class="bar" style="--a:7;--b:15;--c:#7cc9ff"><span data-fr>Recherche</span><span data-en>Research</span> <small data-fr>journalisme · stats</small><small data-en>journalism · stats</small></div></div>
+    <div class="row"><div class="bar" style="--a:14;--b:22;--c:#a78bfa">Cervo <small data-fr>neuro-médical</small><small data-en>neuro-medical</small></div></div>
+    <div class="row"><div class="bar fuzzy" style="--a:17;--b:23;--c:#c3cad8">Desjardins <small data-fr>cybersécurité</small><small data-en>cybersecurity</small></div></div>
+    <div class="row"><div class="bar fuzzy" style="--a:20;--b:25;--c:#ff9fb3">BettyExplorer</div></div>
+    <div class="row"><div class="bar fuzzy" style="--a:23;--b:35;--c:#ff6b8b">CyberCrew · Quantum Frame <small data-fr>dév., puis associé 20 %</small><small data-en>dev, then 20% co-owner</small></div></div>
+    <div class="row"><div class="bar fuzzy" style="--a:33;--b:40;--c:#e8d36a">Metro <small data-fr>terrain + bureau</small><small data-en>floor + desk</small></div></div>
+    <div class="row"><div class="bar" style="--a:39;--b:41;--c:#ffb547"><span data-fr>IA</span><span data-en>AI</span></div></div>
+  </div>
+  <p class="tl-note"><span data-fr>Les bords flous : des périodes qui se sont chevauchées.</span><span data-en>Soft edges: periods that overlapped.</span></p>
+  <div class="jobs">
+    <div><h4>Desjardins</h4><p data-fr>Équipe de cybersécurité.</p><p data-en>Cybersecurity team.</p></div>
+    <div><h4>BettyExplorer</h4><p data-fr>Fondateur et seul développeur : analyse de collections, 46 créateurs.</p><p data-en>Founder and sole developer: collection analytics, 46 creators.</p></div>
+    <div><h4>CyberCrew</h4><p data-fr>Développeur, puis associé à 20 %. Outils NFT, Quantum Frame, Migration Station.</p><p data-en>Developer, then 20% co-owner. NFT tooling, Quantum Frame, Migration Station.</p></div>
+    <div><h4>Metro</h4><p data-fr>Deux postes en parallèle : préparation de commandes (travail physique, cadence soutenue) et un poste de bureau.</p><p data-en>Two jobs at once: order picking (physical, fast-paced) and a desk job.</p></div>
+  </div>
+</section>
+
+<!-- ============================== QUALITIES ============================== -->
+<section id="about">
+  <div class="eyebrow">06 · <span data-fr>Qui je suis</span><span data-en>Who I am</span></div>
+  <h2><span data-fr>J’écris du code depuis mes 14 ans, <em>et je n’ai jamais arrêté.</em></span><span data-en>I’ve been writing code since I was 14, <em>and never stopped.</em></span></h2>
+  <p class="lede"><span data-fr>Tout a commencé par des algorithmes, et c’est devenu une façon de voir les choses : une tâche manuelle et répétitive n’a aucun sens quand un programme peut la faire, alors j’automatise. Je suis passionné par ce que je fais et je veux comprendre comment fonctionne le monde ; c’est pour ça que j’ai étudié la physique. En chemin, j’ai donné des cours particuliers, remporté quelques compétitions de mathématiques et fait du bénévolat pour le recrutement et l’intégration des étudiants. Je veux contribuer à un avenir meilleur, et faire partie de ceux qui le construisent.</span><span data-en>It started with algorithms and became a way of seeing things: a manual, repetitive task makes no sense when a program can do it, so I automate it. I’m passionate about what I do and I want to understand how the world works; that’s why I studied physics. Along the way I tutored, won a couple of math competitions, and volunteered to help with student recruitment and integration. I want to help build a better future, and be one of the people building it.</span></p>
+  <div class="q">
+    <div><b><span data-fr>Autonomie</span><span data-en>Autonomy</span></b><span data-fr>Des produits menés seul, de l’idée à la production.</span><span data-en>Products taken alone from idea to production.</span></div>
+    <div><b><span data-fr>Éthique de travail</span><span data-en>Work ethic</span></b><span data-fr>Chez Metro, travailler fort n’est pas qu’encouragé, c’est exigé : qui ne suit pas le rythme est sanctionné.</span><span data-en>At Metro, hard work isn’t just encouraged, it’s required: fall behind the pace and you’re sanctioned.</span></div>
+    <div><b><span data-fr>Polyvalence</span><span data-en>Versatility</span></b><span data-fr>Physique, neuro-médical, cybersécurité, journalisme, informatique, travail manuel, et bien plus.</span><span data-en>Physics, neuro-medical, cybersecurity, journalism, computer science, manual labour, and much more.</span></div>
+    <div><b><span data-fr>Rigueur</span><span data-en>Rigour</span></b><span data-fr>La méthode scientifique, appliquée au code : mesurer, tester, prouver.</span><span data-en>The scientific method applied to code: measure, test, prove.</span></div>
+    <div><b><span data-fr>Apprend vite</span><span data-en>Fast learner</span></b><span data-fr>Apprendre est ce que j’aime le plus. Curieux de tout, comprendre comment tout fonctionne est une seconde nature.</span><span data-en>Learning is what I love most. Curious about everything, understanding how it all works is second nature.</span></div>
+    <div><b><span data-fr>Résolution de problèmes</span><span data-en>Problem solving</span></b><span data-fr>Là où je m’épanouis : je ne supporte pas ce qui est brisé, et plus le problème est dur, plus il me faut le résoudre.</span><span data-en>Where I thrive: I can’t stand what’s broken, and the harder the problem, the more I need to solve it.</span></div>
+  </div>
+  <div class="skills">
+    <div><h4><span data-fr>Back-end &amp; données</span><span data-en>Back end &amp; data</span></h4><p>Python · FastAPI · aiohttp · Fastify · PostgreSQL · MongoDB · MySQL · Firebase · <span data-fr>API REST / OpenAPI</span><span data-en>REST / OpenAPI</span> · pytest · Playwright</p></div>
+    <div><h4><span data-fr>Cloud &amp; infra</span><span data-en>Cloud &amp; infra</span></h4><p>AWS · Linux · systemd · <span data-fr>VPN WireGuard</span><span data-en>WireGuard VPN</span> · <span data-fr>sauvegardes restic</span><span data-en>restic backups</span> · Git / GitHub</p></div>
+    <div><h4><span data-fr>IA &amp; apprentissage machine</span><span data-en>AI &amp; machine learning</span></h4><p><span data-fr>Formation en apprentissage machine</span><span data-en>Machine learning background</span> · <span data-fr>vision (YOLO)</span><span data-en>vision (YOLO)</span> · Claude Code · Codex · hooks · <span data-fr>sous-agents</span><span data-en>sub-agents</span> · Whisper · <span data-fr>évaluation de prompts</span><span data-en>prompt evaluation</span></p></div>
+    <div><h4><span data-fr>Langages</span><span data-en>Languages</span></h4><p>Python · TypeScript / JavaScript · SQL · C# · Kotlin · GDScript · Lua · C · Java · PHP</p></div>
+    <div><h4><span data-fr>Jeux &amp; rendu</span><span data-en>Games &amp; rendering</span></h4><p>Unreal Engine · Godot · Phaser · three.js · WebGPU / WGSL · GLSL</p></div>
+    <div><h4><span data-fr>Langues</span><span data-en>Languages spoken</span></h4><p><span data-fr>Français · anglais</span><span data-en>French · English</span></p></div>
+  </div>
+</section>
+
+<footer id="contact" class="cvf">
+  <div class="big"><span data-fr>Parlons <em>outillage.</em></span><span data-en>Let’s talk <em>tooling.</em></span></div>
+  <div class="contacts">
+    <a class="pill" href="mailto:maxrioux100@gmail.com">maxrioux100@gmail.com</a>
+    <a class="pill" id="linkedin" href="#" hidden>LinkedIn</a>
+  </div>
+</footer>
+</main>
+
+<script src="cv.js"></script>
+</body>
+</html>
